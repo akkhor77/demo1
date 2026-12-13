@@ -1,2 +1,4 @@
 # demo1
-for practice
+this is my first git repository
+<br>
+Author-akkhor
